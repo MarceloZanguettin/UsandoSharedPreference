@@ -1,5 +1,6 @@
 package com.example.usandosharedpreference
 
+import android.content.Intent
 import android.content.SharedPreferences
 import android.os.Bundle
 import android.view.View
@@ -55,5 +56,10 @@ class MainActivity : AppCompatActivity() {
         val editor = sharedPreferences.edit()
         editor.putBoolean("ligado", ligado)
         editor.commit()
+    }
+
+    fun btConfiguracoesOnClick(view: View) {
+        val intent = Intent(this, SettingsActivity::class.java)
+        startActivity(intent)
     }
 }

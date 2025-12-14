@@ -23,4 +23,11 @@
         android:layout_gravity="center_horizontal"
         android:onClick="btOnOffOnClick" />
 
+    <Button
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Configurações"
+        android:layout_gravity="center_horizontal"
+        android:onClick="btConfiguracoesOnClick" />
+
 </LinearLayout>
